@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de 50 Questões – Python em JS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        .questao { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; border-radius: 5px; }
+        input { margin: 5px 5px 5px 0; }
+        button { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <h1>Lista de 50 Questões – Operadores Lógicos e Aritméticos</h1>
+
+    <!-- Parte 1 -->
+    <section id="parte1">
+        <h2>Parte 1 – Operadores Aritméticos (1 a 20)</h2>
+        <!-- Questões 1 a 20 -->
+        <div class="questao">
+            <h3>1. Soma de dois números</h3>
+            <input type="number" id="q1_num1" placeholder="Número 1">
+            <input type="number" id="q1_num2" placeholder="Número 2">
+            <button onclick="calcularQ1()">Calcular</button>
+            <p>Resultado: <span id="q1_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>2. Subtração do primeiro pelo segundo</h3>
+            <input type="number" id="q2_num1" placeholder="Número 1">
+            <input type="number" id="q2_num2" placeholder="Número 2">
+            <button onclick="calcularQ2()">Calcular</button>
+            <p>Resultado: <span id="q2_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>3. Produto de dois números</h3>
+            <input type="number" id="q3_num1" placeholder="Número 1">
+            <input type="number" id="q3_num2" placeholder="Número 2">
+            <button onclick="calcularQ3()">Calcular</button>
+            <p>Resultado: <span id="q3_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>4. Divisão real do primeiro pelo segundo</h3>
+            <input type="number" id="q4_num1" placeholder="Número 1">
+            <input type="number" id="q4_num2" placeholder="Número 2">
+            <button onclick="calcularQ4()">Calcular</button>
+            <p>Resultado: <span id="q4_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>5. Divisão inteira</h3>
+            <input type="number" id="q5_num1" placeholder="Número 1">
+            <input type="number" id="q5_num2" placeholder="Número 2">
+            <button onclick="calcularQ5()">Calcular</button>
+            <p>Resultado: <span id="q5_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>6. Resto da divisão</h3>
+            <input type="number" id="q6_num1" placeholder="Número 1">
+            <input type="number" id="q6_num2" placeholder="Número 2">
+            <button onclick="calcularQ6()">Calcular</button>
+            <p>Resultado: <span id="q6_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>7. Quadrado de um número</h3>
+            <input type="number" id="q7_num" placeholder="Número">
+            <button onclick="calcularQ7()">Calcular</button>
+            <p>Resultado: <span id="q7_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>8. Raiz quadrada de um número</h3>
+            <input type="number" id="q8_num" placeholder="Número">
+            <button onclick="calcularQ8()">Calcular</button>
+            <p>Resultado: <span id="q8_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>9. Soma de três números</h3>
+            <input type="number" id="q9_num1" placeholder="Número 1">
+            <input type="number" id="q9_num2" placeholder="Número 2">
+            <input type="number" id="q9_num3" placeholder="Número 3">
+            <button onclick="calcularQ9()">Calcular</button>
+            <p>Resultado: <span id="q9_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>10. Média aritmética de três números</h3>
+            <input type="number" id="q10_num1" placeholder="Número 1">
+            <input type="number" id="q10_num2" placeholder="Número 2">
+            <input type="number" id="q10_num3" placeholder="Número 3">
+            <button onclick="calcularQ10()">Calcular</button>
+            <p>Resultado: <span id="q10_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>11. Dobro de um número</h3>
+            <input type="number" id="q11_num" placeholder="Número">
+            <button onclick="calcularQ11()">Calcular</button>
+            <p>Resultado: <span id="q11_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>12. Triplo de um número</h3>
+            <input type="number" id="q12_num" placeholder="Número">
+            <button onclick="calcularQ12()">Calcular</button>
+            <p>Resultado: <span id="q12_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>13. Número ao cubo</h3>
+            <input type="number" id="q13_num" placeholder="Número">
+            <button onclick="calcularQ13()">Calcular</button>
+            <p>Resultado: <span id="q13_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>14. Diferença entre maior e menor</h3>
+            <input type="number" id="q14_num1" placeholder="Número 1">
+            <input type="number" id="q14_num2" placeholder="Número 2">
+            <button onclick="calcularQ14()">Calcular</button>
+            <p>Resultado: <span id="q14_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>15. Valor com 10% de desconto</h3>
+            <input type="number" id="q15_valor" placeholder="Valor do produto">
+            <button onclick="calcularQ15()">Calcular</button>
+            <p>Resultado: <span id="q15_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>16. Aumento de 15% no salário</h3>
+            <input type="number" id="q16_salario" placeholder="Salário">
+            <button onclick="calcularQ16()">Calcular</button>
+            <p>Resultado: <span id="q16_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>17. Idade em meses</h3>
+            <input type="number" id="q17_idade" placeholder="Idade em anos">
+            <button onclick="calcularQ17()">Calcular</button>
+            <p>Resultado: <span id="q17_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>18. Idade em dias (365 dias/ano)</h3>
+            <input type="number" id="q18_idade" placeholder="Idade em anos">
+            <button onclick="calcularQ18()">Calcular</button>
+            <p>Resultado: <span id="q18_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>19. Sucessor e antecessor</h3>
+            <input type="number" id="q19_num" placeholder="Número">
+            <button onclick="calcularQ19()">Calcular</button>
+            <p>Resultado: <span id="q19_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>20. Maior entre dois números</h3>
+            <input type="number" id="q20_num1" placeholder="Número 1">
+            <input type="number" id="q20_num2" placeholder="Número 2">
+            <button onclick="calcularQ20()">Calcular</button>
+            <p>Resultado: <span id="q20_result"></span></p>
+        </div>
+    </section>
+
+    <!-- Parte 2 -->
+    <section id="parte2">
+        <h2>Parte 2 – Operadores Lógicos (21 a 35)</h2>
+        <!-- Questões 21 a 35 -->
+        <div class="questao">
+            <h3>21. Maior de idade?</h3>
+            <input type="number" id="q21_idade" placeholder="Idade">
+            <button onclick="calcularQ21()">Calcular</button>
+            <p>Resultado: <span id="q21_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>22. Primeiro número maior que o segundo?</h3>
+            <input type="number" id="q22_num1" placeholder="Número 1">
+            <input type="number" id="q22_num2" placeholder="Número 2">
+            <button onclick="calcularQ22()">Calcular</button>
+            <p>Resultado: <span id="q22_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>23. Número positivo?</h3>
+            <input type="number" id="q23_num" placeholder="Número">
+            <button onclick="calcularQ23()">Calcular</button>
+            <p>Resultado: <span id="q23_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>24. Número par?</h3>
+            <input type="number" id="q24_num" placeholder="Número">
+            <button onclick="calcularQ24()">Calcular</button>
+            <p>Resultado: <span id="q24_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>25. Dois números pares ao mesmo tempo?</h3>
+            <input type="number" id="q25_num1" placeholder="Número 1">
+            <input type="number" id="q25_num2" placeholder="Número 2">
+            <button onclick="calcularQ25()">Calcular</button>
+            <p>Resultado: <span id="q25_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>26. Pelo menos um número par?</h3>
+            <input type="number" id="q26_num1" placeholder="Número 1">
+            <input type="number" id="q26_num2" placeholder="Número 2">
+            <button onclick="calcularQ26()">Calcular</button>
+            <p>Resultado: <span id="q26_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>27. Dois números ímpares?</h3>
+            <input type="number" id="q27_num1" placeholder="Número 1">
+            <input type="number" id="q27_num2" placeholder="Número 2">
+            <button onclick="calcularQ27()">Calcular</button>
+            <p>Resultado: <span id="q27_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>28. Pode dirigir (idade ≥ 18)?</h3>
+            <input type="number" id="q28_idade" placeholder="Idade">
+            <button onclick="calcularQ28()">Calcular</button>
+            <p>Resultado: <span id="q28_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>29. Aluno aprovado (nota ≥ 6)?</h3>
+            <input type="number" id="q29_nota" placeholder="Nota">
+            <button onclick="calcularQ29()">Calcular</button>
+            <p>Resultado: <span id="q29_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>30. Média de duas notas ≥ 6?</h3>
+            <input type="number" id="q30_nota1" placeholder="Nota 1">
+            <input type="number" id="q30_nota2" placeholder="Nota 2">
+            <button onclick="calcularQ30()">Calcular</button>
+            <p>Resultado: <span id="q30_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>31. Ambos os números > 10?</h3>
+            <input type="number" id="q31_num1" placeholder="Número 1">
+            <input type="number" id="q31_num2" placeholder="Número 2">
+            <button onclick="calcularQ31()">Calcular</button>
+            <p>Resultado: <span id="q31_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>32. Três números positivos?</h3>
+            <input type="number" id="q32_num1" placeholder="Número 1">
+            <input type="number" id="q32_num2" placeholder="Número 2">
+            <input type="number" id="q32_num3" placeholder="Número 3">
+            <button onclick="calcularQ32()">Calcular</button>
+            <p>Resultado: <span id="q32_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>33. Número entre 10 e 50?</h3>
+            <input type="number" id="q33_num" placeholder="Número">
+            <button onclick="calcularQ33()">Calcular</button>
+            <p>Resultado: <span id="q33_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>34. Número não está entre 100 e 200?</h3>
+            <input type="number" id="q34_num" placeholder="Número">
+            <button onclick="calcularQ34()">Calcular</button>
+            <p>Resultado: <span id="q34_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>35. Idade entre 18 e 30 anos?</h3>
+            <input type="number" id="q35_idade" placeholder="Idade">
+            <button onclick="calcularQ35()">Calcular</button>
+            <p>Resultado: <span id="q35_result"></span></p>
+        </div>
+    </section>
+
+    <!-- Parte 3 -->
+    <section id="parte3">
+        <h2>Parte 3 – Aritmética + Lógica (36 a 50)</h2>
+        <!-- Questões 36 a 50 -->
+        <div class="questao">
+            <h3>36. Soma > 100?</h3>
+            <input type="number" id="q36_num1" placeholder="Número 1">
+            <input type="number" id="q36_num2" placeholder="Número 2">
+            <button onclick="calcularQ36()">Calcular</button>
+            <p>Resultado: <span id="q36_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>37. Média de três números > 7?</h3>
+            <input type="number" id="q37_num1" placeholder="Número 1">
+            <input type="number" id="q37_num2" placeholder="Número 2">
+            <input type="number" id="q37_num3" placeholder="Número 3">
+            <button onclick="calcularQ37()">Calcular</button>
+            <p>Resultado: <span id="q37_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>38. Resto da divisão do primeiro pelo segundo é zero?</h3>
+            <input type="number" id="q38_num1" placeholder="Número 1">
+            <input type="number" id="q38_num2" placeholder="Número 2">
+            <button onclick="calcularQ38()">Calcular</button>
+            <p>Resultado: <span id="q38_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>39. Produto >50 e <100?</h3>
+            <input type="number" id="q39_num1" placeholder="Número 1">
+            <input type="number" id="q39_num2" placeholder="Número 2">
+            <button onclick="calcularQ39()">Calcular</button>
+            <p>Resultado: <span id="q39_result"></span></p>
+        </div>
+
+        <div class="questao">
+            <h3>40. Número é positivo e par?</h3>
+            <input type="number" id="q40_num" placeholder="Número">
+            <button onclick="calcularQ40()">Calcular</button>
+            <p>Resultado: <span id="q40_result"></span></p>
+        </div>
+
+        <!-- Questões 41 a 50 -->
+<div class="questao">
+    <h3>41. Número é múltiplo de 5?</h3>
+    <input type="number" id="q41_num" placeholder="Número">
+    <button onclick="calcularQ41()">Calcular</button>
+    <p>Resultado: <span id="q41_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>42. Número é múltiplo de 3 e 5?</h3>
+    <input type="number" id="q42_num" placeholder="Número">
+    <button onclick="calcularQ42()">Calcular</button>
+    <p>Resultado: <span id="q42_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>43. Número é positivo ou negativo?</h3>
+    <input type="number" id="q43_num" placeholder="Número">
+    <button onclick="calcularQ43()">Calcular</button>
+    <p>Resultado: <span id="q43_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>44. Número está entre 1 e 10 ou entre 20 e 30?</h3>
+    <input type="number" id="q44_num" placeholder="Número">
+    <button onclick="calcularQ44()">Calcular</button>
+    <p>Resultado: <span id="q44_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>45. Número é ímpar e maior que 50?</h3>
+    <input type="number" id="q45_num" placeholder="Número">
+    <button onclick="calcularQ45()">Calcular</button>
+    <p>Resultado: <span id="q45_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>46. Diferença entre dois números > 10?</h3>
+    <input type="number" id="q46_num1" placeholder="Número 1">
+    <input type="number" id="q46_num2" placeholder="Número 2">
+    <button onclick="calcularQ46()">Calcular</button>
+    <p>Resultado: <span id="q46_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>47. Produto de três números é positivo?</h3>
+    <input type="number" id="q47_num1" placeholder="Número 1">
+    <input type="number" id="q47_num2" placeholder="Número 2">
+    <input type="number" id="q47_num3" placeholder="Número 3">
+    <button onclick="calcularQ47()">Calcular</button>
+    <p>Resultado: <span id="q47_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>48. Número é múltiplo de 2 ou 7?</h3>
+    <input type="number" id="q48_num" placeholder="Número">
+    <button onclick="calcularQ48()">Calcular</button>
+    <p>Resultado: <span id="q48_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>49. Número é maior que 100 ou menor que 50?</h3>
+    <input type="number" id="q49_num" placeholder="Número">
+    <button onclick="calcularQ49()">Calcular</button>
+    <p>Resultado: <span id="q49_result"></span></p>
+</div>
+
+<div class="questao">
+    <h3>50. Todos os números são positivos?</h3>
+    <input type="number" id="q50_num1" placeholder="Número 1">
+    <input type="number" id="q50_num2" placeholder="Número 2">
+    <input type="number" id="q50_num3" placeholder="Número 3">
+    <button onclick="calcularQ50()">Calcular</button>
+    <p>Resultado: <span id="q50_result"></span></p>
+</div>
+
+    </section>
+
+    <script src="ativiadade.js"></script>
+</body>
+</html>

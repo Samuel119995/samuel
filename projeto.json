@@ -1,0 +1,20 @@
+[
+    {
+        "Nome": "Ana",
+        "Origem": "Casa",
+        "Destino": "Trabalho",
+        "Meio de Transporte": "Ônibus",
+        "Horário (HH:MM)": 730,
+        "Saída (HH:MM)": 800
+
+    },
+    {
+        "Nome": "Lucas",
+        "Origem": "Casa",
+        "Destino": "Trabalho",
+        "Meio de Transporte": "Ônibus",
+        "Horário (HH:MM)": 730,
+        "Saída (HH:MM)": 800
+    }
+    
+]

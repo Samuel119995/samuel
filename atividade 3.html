@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta nome="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Atividade - Laços de Repetição</title>
+        <script src="atividade 3.js" defer></script>
+
+        <style>
+           body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+.questao {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+input {
+  margin: 5px;
+  padding: 4px;
+}
+
+button {
+  margin: 5px 0;
+  padding: 6px 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #00b3aa;
+}
+
+pre {
+  background: #f9f9f9;
+  padding: 8px;
+  white-space: pre-wrap;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+        </style>
+    </head>
+    <body>
+
+        <h1>Atividade: Laços de Repetição - JavaScript</h1>
+
+        <section id="Lacos">
+
+            <!-- 1 -->
+<div class="questao">
+    <h3>1. Imprimir números de 1 a 10 (for)</h3>
+    <button onclick="q1()">Executar</button>
+    <p>Resultado: <span id="r1"></span></p>
+  </div>
+  
+  <!-- 2 -->
+  <div class="questao">
+    <h3>2. Mostrar números de 10 a 1 (while)</h3>
+    <button onclick="q2()">Executar</button>
+    <p>Resultado: <span id="r2"></span></p>
+  </div>
+  
+  <!-- 3 -->
+  <div class="questao">
+    <h3>3. Imprimir números pares de 1 a 20</h3>
+    <button onclick="q3()">Executar</button>
+    <p>Resultado: <span id="r3"></span></p>
+  </div>
+  
+  <!-- 4 -->
+  <div class="questao">
+    <h3>4. Mostrar números ímpares de 1 a 30</h3>
+    <button onclick="q4()">Executar</button>
+    <p>Resultado: <span id="r4"></span></p>
+  </div>
+  
+  <!-- 5 -->
+  <div class="questao">
+    <h3>5. Soma de 1 até N</h3>
+    <input type="number" id="n5" placeholder="Digite N">
+    <button onclick="q5()">Calcular</button>
+    <p>Resultado: <span id="r5"></span></p>
+  </div>
+  
+  <!-- 6 -->
+  <div class="questao">
+    <h3>6. Múltiplos de 3 entre 1 e 50</h3>
+    <button onclick="q6()">Executar</button>
+    <p>Resultado: <span id="r6"></span></p>
+  </div>
+  
+  <!-- 7 -->
+  <div class="questao">
+    <h3>7. Somar números até digitar 0</h3>
+    <button onclick="q7()">Executar</button>
+    <p>Resultado: <span id="r7"></span></p>
+  </div>
+  
+  <!-- 8 -->
+  <div class="questao">
+    <h3>8. Tabuada de um número (1 a 10)</h3>
+    <input type="number" id="n8" placeholder="Número">
+    <button onclick="q8()">Gerar</button>
+    <pre id="r8"></pre>
+  </div>
+  
+  <!-- 9 -->
+  <div class="questao">
+    <h3>9. Digite 5 números e diga se são pares ou ímpares</h3>
+    <button onclick="q9()">Executar</button>
+    <pre id="r9"></pre>
+  </div>
+  
+  <!-- 10 -->
+  <div class="questao">
+    <h3>10. Contar números positivos até digitar negativo</h3>
+    <button onclick="q10()">Executar</button>
+    <p>Resultado: <span id="r10"></span></p>
+  </div>
+  
+  <!-- 11 -->
+  <div class="questao">
+    <h3>11. Soma dos pares e dos ímpares (10 números)</h3>
+    <button onclick="q11()">Executar</button>
+    <pre id="r11"></pre>
+  </div>
+  
+  <!-- 12 -->
+  <div class="questao">
+    <h3>12. Maior e menor entre 5 números</h3>
+    <button onclick="q12()">Executar</button>
+    <p>Resultado: <span id="r12"></span></p>
+  </div>
+  
+  <!-- 13 -->
+  <div class="questao">
+    <h3>13. Média de 5 notas (aprovado se ≥ 7)</h3>
+    <button onclick="q13()">Executar</button>
+    <p>Resultado: <span id="r13"></span></p>
+  </div>
+  
+  <!-- 14 -->
+  <div class="questao">
+    <h3>14. Quantos múltiplos de 4 entre 1 e 100</h3>
+    <button onclick="q14()">Executar</button>
+    <p>Resultado: <span id="r14"></span></p>
+  </div>
+  
+  <!-- 15 -->
+  <div class="questao">
+    <h3>15. Verificar se o número é primo</h3>
+    <input type="number" id="n15" placeholder="Número">
+    <button onclick="q15()">Verificar</button>
+    <p>Resultado: <span id="r15"></span></p>
+  </div>
+  
+  <!-- 16 -->
+  <div class="questao">
+    <h3>16. Senha com até 3 tentativas (senha: 1234)</h3>
+    <button onclick="q16()">Executar</button>
+    <p>Resultado: <span id="r16"></span></p>
+  </div>
+  
+  <!-- 17 -->
+  <div class="questao">
+    <h3>17. Quadrado dos números de 1 a 10</h3>
+    <button onclick="q17()">Executar</button>
+    <pre id="r17"></pre>
+  </div>
+  
+  <!-- 18 -->
+  <div class="questao">
+    <h3>18. Contar vogais de uma palavra</h3>
+    <input type="text" id="n18" placeholder="Digite uma palavra">
+    <button onclick="q18()">Contar</button>
+    <p>Resultado: <span id="r18"></span></p>
+  </div>
+  
+  <!-- 19 -->
+  <div class="questao">
+    <h3>19. Digite 10 números e conte quantos estão entre 10 e 50</h3>
+    <button onclick="q19()">Executar</button>
+    <p>Resultado: <span id="r19"></span></p>
+  </div>
+  
+  <!-- 20 -->
+  <div class="questao">
+    <h3>20. Tabuada personalizada (número e multiplicador máximo)</h3>
+    <input type="number" id="n20" placeholder="Número">
+    <input type="number" id="m20" placeholder="Multiplicador máximo">
+    <button onclick="q20()">Gerar</button>
+    <pre id="r20"></pre>
+  </div>
+  
+
+
+        </section>
+    </body>
+</html>

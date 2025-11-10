@@ -1,0 +1,12 @@
+
+RELATÓRIO DE ÁNALISE DE Preços
+
+
+EMPRESA:SENAC
+RESPONSAVÉL:Davi saldanha
+DATA:17/10/2025
+
+MÉDIA DE Preços: 2.33
+Produto: Arroz - Preços: 6.99 - ACIMA DO Preços!
+Produto: Feijão - Preços: 7.09 - ACIMA DO Preços!
+Produto: Farofa - Preços: 10.99 - ACIMA DO Preços!
